@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "fcg_func_payments": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7062",
+      "launchBrowser": false
+    }
+  }
+}

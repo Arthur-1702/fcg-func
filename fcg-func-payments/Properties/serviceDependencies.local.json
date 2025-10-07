@@ -1,0 +1,30 @@
+{
+  "dependencies": {
+    "appInsights1": {
+      "type": "appInsights.sdk"
+    },
+    "storage1": {
+      "type": "storage.emulator",
+      "connectionId": "AzureWebJobsStorage"
+    },
+    "secrets1": {
+      "type": "secrets.user"
+    },
+    "storage2": {
+      "serviceConnectorResourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('serviceConnectorResourceGroupName')]/providers/Microsoft.ServiceLinker/locations/eastus/connectors/StorageConnection_D79B8D65E3, /subscriptions/7a3d8d8f-4391-4e9f-87b5-df9e92086f52/resourceGroups/Fiap/providers/Microsoft.ServiceLinker/locations/eastus/connectors/StorageConnection_7523F1289A",
+      "secretStore": "LocalSecretsFile",
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('resourceGroupName')]/providers/Microsoft.Storage/storageAccounts/fiap95a0",
+      "type": "storage.azure",
+      "connectionId": "StorageConnection",
+      "dynamicId": null
+    },
+    "storage3": {
+      "serviceConnectorResourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('serviceConnectorResourceGroupName')]/providers/Microsoft.ServiceLinker/locations/eastus/connectors/StorageConnection1_6F3C053906, /subscriptions/7a3d8d8f-4391-4e9f-87b5-df9e92086f52/resourceGroups/Fiap/providers/Microsoft.ServiceLinker/locations/eastus/connectors/StorageConnection1_81EC409C29",
+      "secretStore": "LocalSecretsFile",
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('resourceGroupName')]/providers/Microsoft.Storage/storageAccounts/fiap95a0",
+      "type": "storage.azure",
+      "connectionId": "StorageConnection1",
+      "dynamicId": null
+    }
+  }
+}
